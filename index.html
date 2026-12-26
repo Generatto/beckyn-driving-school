@@ -1,0 +1,2142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beckyn Driving School &amp; Computer College — Machakos | The Key to Safe Driving</title>
+  <meta name="description" content="Beckyn Driving School &amp; Computer College in Machakos Town, Tala, Kimutwa, and Kitengela. Driving lessons, refresher &amp; weekend classes, free basic mechanics and defensive driving, computer packages (KSh 4,500), and passport photos.">
+  <style>
+    :root {
+      --navy-950: #081b38;
+      --navy-900: #0d2852;
+      --navy-800: #133870;
+      --navy-700: #1c4c94;
+      --blue-100: #e8f0fb;
+      --blue-50: #f4f7fc;
+      --white: #ffffff;
+      --ink: #132136;
+      --slate: #44566e;
+      --border: #d5dfec;
+      --accent: #e09f1f;
+      --accent-dark: #b97d0b;
+      --accent-soft: #fdf5e4;
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+      --shadow-sm: 0 2px 8px rgba(13, 40, 82, 0.06);
+      --shadow-md: 0 10px 28px rgba(13, 40, 82, 0.10);
+      --max-w: 1140px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 78px;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      color: var(--ink);
+      background-color: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img, svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    button, input, select, textarea {
+      font: inherit;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--navy-900);
+      color: var(--white);
+      padding: 10px 16px;
+      z-index: 200;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .skip-link:focus {
+      left: 12px;
+      top: 12px;
+      border-radius: var(--radius-sm);
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin-inline: auto;
+      padding-inline: 20px;
+    }
+
+    /* Sticky Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.97);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(8px);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 70px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-name {
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: var(--navy-900);
+      letter-spacing: -0.01em;
+    }
+
+    .brand-sub {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--slate);
+    }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .main-nav a {
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--ink);
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      transition: background-color 0.18s ease, color 0.18s ease;
+    }
+
+    .main-nav a:hover,
+    .main-nav a.is-active {
+      background: var(--blue-100);
+      color: var(--navy-800);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      font-size: 0.93rem;
+      text-decoration: none;
+      border: 2px solid transparent;
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+      line-height: 1.2;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: var(--navy-900);
+      color: var(--white);
+    }
+
+    .btn-primary:hover {
+      background: var(--navy-800);
+    }
+
+    .btn-accent {
+      background: var(--accent);
+      color: var(--navy-950);
+    }
+
+    .btn-accent:hover {
+      background: #ebae30;
+    }
+
+    .btn-outline-light {
+      background: transparent;
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.55);
+    }
+
+    .btn-outline-light:hover {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: var(--white);
+    }
+
+    .btn-outline-navy {
+      background: var(--white);
+      color: var(--navy-900);
+      border-color: var(--navy-900);
+    }
+
+    .btn-outline-navy:hover {
+      background: var(--blue-50);
+    }
+
+    .btn-sm {
+      padding: 8px 14px;
+      font-size: 0.86rem;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: var(--blue-50);
+      border: 1px solid var(--border);
+      color: var(--navy-900);
+      width: 42px;
+      height: 42px;
+      border-radius: var(--radius-sm);
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      background: linear-gradient(155deg, var(--navy-950) 0%, var(--navy-900) 58%, var(--navy-800) 100%);
+      color: var(--white);
+      padding: 58px 0 66px;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 6px;
+      background: repeating-linear-gradient(
+        90deg,
+        var(--accent) 0 36px,
+        transparent 36px 56px
+      );
+      opacity: 0.9;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.9fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      margin: 0 0 14px;
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      color: var(--white);
+    }
+
+    .hero-tagline {
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: #dbe8fb;
+      margin: 0 0 14px;
+    }
+
+    .hero-copy {
+      margin: 0 0 26px;
+      color: #d0dff4;
+      font-size: 1rem;
+      max-width: 58ch;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .hero-note {
+      font-size: 0.88rem;
+      color: #c5d7f2;
+      margin: 0;
+    }
+
+    .hero-card {
+      background: var(--white);
+      color: var(--ink);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-md);
+      border-top: 5px solid var(--accent);
+    }
+
+    .car-illustration {
+      background: var(--blue-50);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px 16px 10px;
+      margin-bottom: 18px;
+    }
+
+    .hero-card h2 {
+      margin: 0 0 10px;
+      font-size: 1.12rem;
+      color: var(--navy-900);
+    }
+
+    .quick-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 16px;
+      display: grid;
+      gap: 10px;
+      font-size: 0.92rem;
+    }
+
+    .quick-list li {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+
+    .quick-list svg {
+      flex-shrink: 0;
+      margin-top: 3px;
+      color: var(--navy-700);
+    }
+
+    .quick-phones {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .phone-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--blue-50);
+      border: 1px solid var(--border);
+      color: var(--navy-900);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.84rem;
+      padding: 6px 10px;
+      border-radius: var(--radius-sm);
+    }
+
+    .phone-chip:hover {
+      background: var(--blue-100);
+    }
+
+    /* Trust Strip */
+    .trust-strip {
+      background: var(--blue-50);
+      border-bottom: 1px solid var(--border);
+      padding: 26px 0;
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .trust-item {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy-800);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+    }
+
+    .trust-item strong {
+      display: block;
+      font-size: 1rem;
+      color: var(--navy-900);
+      margin-bottom: 3px;
+    }
+
+    .trust-item span {
+      display: block;
+      font-size: 0.86rem;
+      color: var(--slate);
+      line-height: 1.4;
+    }
+
+    /* Sections */
+    .section {
+      padding: 64px 0;
+    }
+
+    .section-alt {
+      background: var(--blue-50);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 34px;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-dark);
+      margin-bottom: 8px;
+    }
+
+    .section-head h2 {
+      margin: 0 0 10px;
+      font-size: clamp(1.55rem, 2.7vw, 2.15rem);
+      color: var(--navy-900);
+      line-height: 1.2;
+      letter-spacing: -0.015em;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--slate);
+      font-size: 1rem;
+    }
+
+    /* Why Choose + Quick Contact */
+    .why-layout {
+      display: grid;
+      grid-template-columns: 1.45fr 0.85fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .benefit-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .benefit-top {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .icon-badge {
+      width: 36px;
+      height: 36px;
+      border-radius: var(--radius-sm);
+      background: var(--blue-100);
+      color: var(--navy-900);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .benefit-card h3 {
+      margin: 0;
+      font-size: 1rem;
+      color: var(--navy-900);
+    }
+
+    .benefit-card p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--slate);
+    }
+
+    .quick-contact-box {
+      background: var(--navy-900);
+      color: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .quick-contact-box h3 {
+      margin: 0 0 8px;
+      font-size: 1.25rem;
+      color: var(--white);
+    }
+
+    .quick-contact-box > p {
+      margin: 0 0 18px;
+      color: #d4e2f7;
+      font-size: 0.93rem;
+    }
+
+    .contact-stack {
+      display: grid;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      text-decoration: none;
+      color: var(--white);
+      font-size: 0.92rem;
+      transition: background-color 0.16s ease;
+    }
+
+    .contact-row:hover {
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    .contact-row span:first-child {
+      color: #bfd4f2;
+      font-size: 0.82rem;
+    }
+
+    .contact-row strong {
+      font-size: 0.95rem;
+    }
+
+    /* Courses Filter Tabs & Grid */
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 26px;
+    }
+
+    .tab-btn {
+      background: var(--white);
+      border: 1px solid var(--border);
+      color: var(--navy-900);
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 9px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--navy-700);
+    }
+
+    .tab-btn[aria-selected="true"] {
+      background: var(--navy-900);
+      color: var(--white);
+      border-color: var(--navy-900);
+    }
+
+    .courses-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .course-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .course-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .course-card[hidden] {
+      display: none;
+    }
+
+    .course-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .course-tag {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--navy-800);
+      background: var(--blue-100);
+      padding: 4px 9px;
+      border-radius: 4px;
+    }
+
+    .price-pill {
+      font-size: 0.8rem;
+      font-weight: 800;
+      background: var(--accent-soft);
+      color: var(--ink);
+      border: 1px solid #ecc67b;
+      padding: 4px 10px;
+      border-radius: 4px;
+    }
+
+    .course-card h3 {
+      margin: 0 0 8px;
+      font-size: 1.15rem;
+      color: var(--navy-900);
+    }
+
+    .course-card p {
+      margin: 0 0 12px;
+      font-size: 0.92rem;
+      color: var(--slate);
+    }
+
+    .course-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 6px;
+      font-size: 0.87rem;
+      color: var(--ink);
+    }
+
+    .course-list li {
+      position: relative;
+      padding-left: 18px;
+    }
+
+    .course-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 8px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent-dark);
+    }
+
+    .course-foot {
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .fee-note {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--navy-800);
+    }
+
+    /* 3-Step Enrolment */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .step-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      position: relative;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .step-num {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--navy-900);
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 1.05rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+
+    .step-card h3 {
+      margin: 0 0 8px;
+      font-size: 1.08rem;
+      color: var(--navy-900);
+    }
+
+    .step-card p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--slate);
+    }
+
+    /* Branches */
+    .branches-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .branch-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .branch-card.is-main {
+      border-color: var(--navy-800);
+      border-top: 4px solid var(--navy-900);
+    }
+
+    .branch-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .branch-head h3 {
+      margin: 0;
+      font-size: 1.18rem;
+      color: var(--navy-900);
+    }
+
+    .branch-badge {
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 9px;
+      border-radius: 4px;
+      background: var(--accent-soft);
+      color: var(--ink);
+      border: 1px solid #ecc67b;
+    }
+
+    .branch-badge.subtle {
+      background: var(--blue-100);
+      color: var(--navy-800);
+      border-color: transparent;
+    }
+
+    .branch-address {
+      margin: 0 0 10px;
+      font-size: 0.95rem;
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .branch-desc {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--slate);
+    }
+
+    .branch-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: grid;
+      gap: 12px;
+      max-width: 860px;
+    }
+
+    .faq-item {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      background: transparent;
+      border: 0;
+      padding: 18px 20px;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      cursor: pointer;
+      color: var(--navy-900);
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    .faq-trigger:hover {
+      background: var(--blue-50);
+    }
+
+    .faq-icon {
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+
+    .faq-trigger[aria-expanded="true"] .faq-icon {
+      transform: rotate(180deg);
+    }
+
+    .faq-panel {
+      padding: 0 20px 18px;
+      color: var(--slate);
+      font-size: 0.95rem;
+    }
+
+    .faq-panel[hidden] {
+      display: none;
+    }
+
+    /* Enrol / Contact */
+    .enrol-grid {
+      display: grid;
+      grid-template-columns: 0.92fr 1.15fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .contact-panel {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .contact-panel h3 {
+      margin: 0 0 10px;
+      font-size: 1.2rem;
+      color: var(--navy-900);
+    }
+
+    .contact-panel > p {
+      margin: 0 0 18px;
+      color: var(--slate);
+      font-size: 0.94rem;
+    }
+
+    .channel-list {
+      display: grid;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .channel-item {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      padding: 12px 14px;
+      background: var(--blue-50);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+    }
+
+    .channel-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--slate);
+    }
+
+    .channel-value {
+      font-weight: 700;
+      color: var(--navy-900);
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    .channel-value:hover {
+      text-decoration: underline;
+    }
+
+    .wa-buttons {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .form-panel {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-top: 5px solid var(--navy-900);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .form-panel h3 {
+      margin: 0 0 6px;
+      font-size: 1.25rem;
+      color: var(--navy-900);
+    }
+
+    .form-panel > p {
+      margin: 0 0 20px;
+      color: var(--slate);
+      font-size: 0.93rem;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field.full {
+      grid-column: 1 / -1;
+    }
+
+    .field label {
+      font-size: 0.87rem;
+      font-weight: 700;
+      color: var(--navy-900);
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #b9c7da;
+      border-radius: var(--radius-sm);
+      background: var(--white);
+      color: var(--ink);
+      font-size: 0.95rem;
+    }
+
+    .field textarea {
+      resize: vertical;
+      min-height: 82px;
+    }
+
+    .form-actions {
+      margin-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .preview-box {
+      margin-top: 16px;
+      padding: 14px;
+      background: var(--blue-50);
+      border: 1px dashed var(--navy-700);
+      border-radius: var(--radius-sm);
+      font-size: 0.87rem;
+      color: var(--ink);
+    }
+
+    .preview-box strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--navy-900);
+    }
+
+    .preview-text {
+      white-space: pre-wrap;
+      margin: 0;
+      font-family: inherit;
+    }
+
+    .status-note {
+      margin-top: 10px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--navy-800);
+      min-height: 1.2em;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--navy-950);
+      color: #d6e3f7;
+      padding: 52px 0 26px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr 1fr 1fr;
+      gap: 28px;
+      padding-bottom: 34px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .footer-brand {
+      color: var(--white);
+      font-size: 1.12rem;
+      font-weight: 800;
+      margin: 0 0 6px;
+    }
+
+    .footer-tagline {
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.92rem;
+      margin: 0 0 12px;
+    }
+
+    .site-footer h4 {
+      margin: 0 0 12px;
+      color: var(--white);
+      font-size: 0.95rem;
+    }
+
+    .footer-links {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 8px;
+      font-size: 0.9rem;
+    }
+
+    .footer-links a {
+      text-decoration: none;
+      color: #d0def3;
+    }
+
+    .footer-links a:hover {
+      color: var(--white);
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      padding-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.85rem;
+      color: #afc3e3;
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .hero-grid,
+      .why-layout,
+      .enrol-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .trust-grid,
+      .courses-grid,
+      .steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 760px) {
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .header-actions .btn-call-desktop {
+        display: none;
+      }
+
+      .main-nav {
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        background: var(--white);
+        border-bottom: 1px solid var(--border);
+        box-shadow: var(--shadow-md);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 12px 20px 18px;
+        display: none;
+      }
+
+      .main-nav.is-open {
+        display: flex;
+      }
+
+      .main-nav a {
+        padding: 10px 12px;
+      }
+
+      .trust-grid,
+      .benefits-grid,
+      .courses-grid,
+      .steps-grid,
+      .branches-grid,
+      .form-grid,
+      .wa-buttons,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section {
+        padding: 46px 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Beckyn Driving School & Computer College Home">
+        <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
+          <rect x="2" y="2" width="40" height="40" rx="9" fill="#0d2852"/>
+          <circle cx="22" cy="22" r="13" fill="none" stroke="#ffffff" stroke-width="2.6"/>
+          <circle cx="22" cy="22" r="3.2" fill="#e09f1f"/>
+          <path d="M10.5 20.5h8.5m6 0h8.5M22 25.2v9.5" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Beckyn Driving School</span>
+          <span class="brand-sub">&amp; Computer College</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a href="#home" class="is-active" data-nav="home">Home</a>
+        <a href="#courses" data-nav="courses">Courses</a>
+        <a href="#branches" data-nav="branches">Branches</a>
+        <a href="#faq" data-nav="faq">FAQ</a>
+        <a href="#enrol" data-nav="enrol">Enrol / Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm btn-call-desktop" href="tel:+254745427995">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          Call 0745 427 995
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Machakos Town &bull; Tala &bull; Kimutwa &bull; Kitengela</div>
+          <h1>The Key to Safe Driving</h1>
+          <p class="hero-tagline">Beckyn Driving School &amp; Computer College — Practical driver training &amp; computer skills in Machakos County and Kitengela.</p>
+          <p class="hero-copy">
+            Train with professional instructors on light vehicles, motorcycles, and heavy vehicles, or sharpen your skills with affordable refresher and weekend classes. Every learner benefits from free basic mechanics, free defensive driving, first aid classes, and long-distance road training.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-accent" href="tel:+254745427995">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              Call Now: 0745 427 995
+            </a>
+            <a class="btn btn-outline-light" href="https://wa.me/254745427995?text=Hello%20Beckyn%20Driving%20School%2C%20I%20would%20like%20to%20enquire%20about%20your%20courses%20and%20fees." target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+              WhatsApp Us
+            </a>
+          </div>
+          <p class="hero-note">Computer Packages: <strong>KSh 4,500</strong> &bull; Driving courses: <strong>Call or WhatsApp for current fees</strong></p>
+        </div>
+
+        <aside class="hero-card" aria-label="Main Branch and Quick Contact Summary">
+          <div class="car-illustration">
+            <svg viewBox="0 0 360 112" role="img" aria-label="Blue and white Beckyn Driving School training car illustration">
+              <rect x="0" y="92" width="360" height="14" rx="4" fill="#133870"/>
+              <path d="M16 99h28m28 0h28m28 0h28m28 0h28m28 0h28m28 0h28" stroke="#e09f1f" stroke-width="3" stroke-linecap="round"/>
+              <!-- Roof Learner Sign -->
+              <rect x="150" y="12" width="44" height="16" rx="3" fill="#ffffff" stroke="#0d2852" stroke-width="2.5"/>
+              <text x="172" y="24" text-anchor="middle" font-size="11" font-weight="800" fill="#c41e1e" font-family="sans-serif">L</text>
+              <!-- Car Body (Blue & White) -->
+              <path d="M58 64 L92 31 C97 26 105 24 114 24 H216 C228 24 238 27 246 34 L274 56 L304 60 C313 62 318 68 318 76 V84 C318 88 315 90 310 90 H52 C47 90 44 87 44 82 V72 C44 67 49 65 58 64 Z" fill="#ffffff" stroke="#0d2852" stroke-width="3"/>
+              <!-- Blue Lower Stripe -->
+              <path d="M46 72 H316 V83 C316 87 314 89 309 89 H53 C48 89 46 87 46 83 Z" fill="#0d2852"/>
+              <rect x="46" y="68" width="270" height="4" fill="#e09f1f"/>
+              <!-- Windows -->
+              <path d="M98 34 L73 58 H148 V34 Z" fill="#dbe8fb" stroke="#0d2852" stroke-width="2"/>
+              <path d="M158 34 V58 H258 L234 36 C229 34 223 34 216 34 Z" fill="#dbe8fb" stroke="#0d2852" stroke-width="2"/>
+              <!-- Door Label -->
+              <text x="180" y="83" text-anchor="middle" font-size="8.5" font-weight="700" fill="#ffffff" font-family="sans-serif" letter-spacing="1.2">BECKYN DRIVING SCHOOL</text>
+              <!-- Wheels -->
+              <circle cx="102" cy="90" r="15" fill="#132136"/>
+              <circle cx="102" cy="90" r="7" fill="#e8f0fb"/>
+              <circle cx="264" cy="90" r="15" fill="#132136"/>
+              <circle cx="264" cy="90" r="7" fill="#e8f0fb"/>
+            </svg>
+          </div>
+          <h2>Visit Our Main Office</h2>
+          <ul class="quick-list">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span><strong>Machakos Town:</strong> Bus Park, Kilu Mosa Building, 1st Floor, Room 8</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+              </svg>
+              <span><strong>Flexible Classes:</strong> Early morning from 6:30am to late evening at 7:00pm, plus weekends</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+              <span><a href="mailto:beckyndrivingschool@gmail.com">beckyndrivingschool@gmail.com</a></span>
+            </li>
+          </ul>
+          <div class="quick-phones">
+            <a class="phone-chip" href="tel:+254745427995">0745 427 995</a>
+            <a class="phone-chip" href="tel:+254725681225">0725 681 225</a>
+            <a class="phone-chip" href="tel:+254716233916">0716 233 916</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Trust / Stats Strip -->
+    <section class="trust-strip" aria-label="Key school highlights">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <strong>4 Convenient Branches</strong>
+          <span>Machakos Town, Tala, Kimutwa, and Kitengela</span>
+        </div>
+        <div class="trust-item">
+          <strong>Classes 6:30am – 7:00pm</strong>
+          <span>Early morning, evening, and weekend options</span>
+        </div>
+        <div class="trust-item">
+          <strong>Free Mechanics &amp; Defensive</strong>
+          <span>Basic mechanics, defensive driving &amp; first aid classes</span>
+        </div>
+        <div class="trust-item">
+          <strong>Pick &amp; Drop + Long Distance</strong>
+          <span>Real-road experience with professional instructors</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Beckyn + Quick Contact -->
+    <section class="section" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Why Choose Beckyn</span>
+          <h2 id="why-heading">Practical, Well-Rounded Training Built Around Your Schedule</h2>
+          <p>Whether you are a first-time driver, returning to the road with a refresher course, or learning computer skills, we focus on safety, confidence, and convenience.</p>
+        </div>
+
+        <div class="why-layout">
+          <div class="benefits-grid">
+            <article class="benefit-card">
+              <div class="benefit-top">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                  </svg>
+                </span>
+                <h3>Free Basic Mechanics</h3>
+              </div>
+              <p>Understand essential vehicle checks, fluid levels, tyre care, and basic troubleshooting at no extra cost.</p>
+            </article>
+
+            <article class="benefit-card">
+              <div class="benefit-top">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  </svg>
+                </span>
+                <h3>Free Defensive Driving &amp; First Aid</h3>
+              </div>
+              <p>Build hazard awareness, safe overtaking habits, and essential emergency first aid readiness on Kenyan roads.</p>
+            </article>
+
+            <article class="benefit-card">
+              <div class="benefit-top">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+                  </svg>
+                </span>
+                <h3>Early Morning &amp; Late Evening</h3>
+              </div>
+              <p>Classes run from 6:30am up to 7:00pm, plus weekend classes—ideal for workers, college students, and business owners.</p>
+            </article>
+
+            <article class="benefit-card">
+              <div class="benefit-top">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 17h18M5 17l2-7h10l2 7"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="17.5" r="2.5"/>
+                  </svg>
+                </span>
+                <h3>Long-Distance &amp; Pick and Drop</h3>
+              </div>
+              <p>Gain real highway confidence through long-distance training, supported by convenient pick and drop services.</p>
+            </article>
+
+            <article class="benefit-card">
+              <div class="benefit-top">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m22 11-3 3-1.5-1.5"/>
+                  </svg>
+                </span>
+                <h3>Professional Instructors</h3>
+              </div>
+              <p>Patient, experienced instructors guiding you step by step from yard manoeuvres to busy town and highway driving.</p>
+            </article>
+
+            <article class="benefit-card">
+              <div class="benefit-top">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
+                  </svg>
+                </span>
+                <h3>Computer College &amp; Passport Photos</h3>
+              </div>
+              <p>Upgrade your digital skills with our KSh 4,500 computer packages and get quick passport photos right at the school.</p>
+            </article>
+          </div>
+
+          <aside class="quick-contact-box" aria-label="Quick Contact Desk">
+            <h3>Talk to Our Admissions Desk</h3>
+            <p>Ask about current driving fees, class slots from 6:30am to 7:00pm, pick-and-drop routes, or computer packages.</p>
+            <div class="contact-stack">
+              <a class="contact-row" href="tel:+254745427995">
+                <span>Call / WhatsApp Line 1</span>
+                <strong>0745 427 995</strong>
+              </a>
+              <a class="contact-row" href="tel:+254725681225">
+                <span>Call / WhatsApp Line 2</span>
+                <strong>0725 681 225</strong>
+              </a>
+              <a class="contact-row" href="tel:+254716233916">
+                <span>Office Phone Line 3</span>
+                <strong>0716 233 916</strong>
+              </a>
+              <a class="contact-row" href="mailto:beckyndrivingschool@gmail.com">
+                <span>Email</span>
+                <strong>beckyndrivingschool@gmail.com</strong>
+              </a>
+            </div>
+            <a class="btn btn-accent" style="width: 100%;" href="#enrol">Send Enrolment Enquiry</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Courses & Services -->
+    <section class="section section-alt" id="courses" aria-labelledby="courses-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Courses &amp; Services</span>
+          <h2 id="courses-heading">Driving Lessons, Refresher Training &amp; Computer Packages</h2>
+          <p>Filter our services below. For driving categories and refresher classes, please call or WhatsApp us for current fees.</p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Filter courses by category">
+          <button class="tab-btn" type="button" role="tab" aria-selected="true" data-filter="all">All Services</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="driving">Driving Categories</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="flexible">Refresher &amp; Weekend</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="college">Computer &amp; Photos</button>
+        </div>
+
+        <div class="courses-grid" id="courses-grid">
+          <article class="course-card" data-category="driving">
+            <div>
+              <div class="course-meta">
+                <span class="course-tag">Driving Category</span>
+              </div>
+              <h3>Light Vehicle Driving</h3>
+              <p>Comprehensive practical and theory lessons for saloon cars and light vehicles, from basic controls to traffic confidence.</p>
+              <ul class="course-list">
+                <li>Free basic mechanics &amp; defensive driving</li>
+                <li>First aid classes included</li>
+                <li>Long-distance training &amp; pick and drop</li>
+              </ul>
+            </div>
+            <div class="course-foot">
+              <span class="fee-note">Call or WhatsApp for current fees</span>
+              <button class="btn btn-outline-navy btn-sm select-course-btn" type="button" data-course="Light Vehicle Driving">Enquire About Light Vehicle</button>
+            </div>
+          </article>
+
+          <article class="course-card" data-category="driving">
+            <div>
+              <div class="course-meta">
+                <span class="course-tag">Driving Category</span>
+              </div>
+              <h3>Motorcycle Riding</h3>
+              <p>Structured balance, braking, road positioning, and defensive riding training for safe everyday motorcycle operation.</p>
+              <ul class="course-list">
+                <li>Safety-first instruction by experienced trainers</li>
+                <li>Free defensive driving &amp; basic mechanics</li>
+                <li>First aid classes included</li>
+              </ul>
+            </div>
+            <div class="course-foot">
+              <span class="fee-note">Call or WhatsApp for current fees</span>
+              <button class="btn btn-outline-navy btn-sm select-course-btn" type="button" data-course="Motorcycle Riding">Enquire About Motorcycle</button>
+            </div>
+          </article>
+
+          <article class="course-card" data-category="driving">
+            <div>
+              <div class="course-meta">
+                <span class="course-tag">Driving Category</span>
+              </div>
+              <h3>Heavy Vehicle Driving</h3>
+              <p>Hands-on commercial and heavy vehicle training focused on load awareness, reversing, hill starts, and highway discipline.</p>
+              <ul class="course-list">
+                <li>Free defensive driving &amp; basic mechanics</li>
+                <li>Long-distance road training</li>
+                <li>Professional instructors</li>
+              </ul>
+            </div>
+            <div class="course-foot">
+              <span class="fee-note">Call or WhatsApp for current fees</span>
+              <button class="btn btn-outline-navy btn-sm select-course-btn" type="button" data-course="Heavy Vehicle Driving">Enquire About Heavy Vehicle</button>
+            </div>
+          </article>
+
+          <article class="course-card" data-category="flexible">
+            <div>
+              <div class="course-meta">
+                <span class="course-tag">Skill Boost</span>
+              </div>
+              <h3>Affordable Refresher Classes</h3>
+              <p>Ideal if you already hold a driving licence or trained previously and want to rebuild confidence in traffic, parking, or highway driving.</p>
+              <ul class="course-list">
+                <li>Tailored to your specific driving gaps</li>
+                <li>Defensive driving &amp; long-distance practice</li>
+                <li>Pick and drop services available</li>
+              </ul>
+            </div>
+            <div class="course-foot">
+              <span class="fee-note">Call or WhatsApp for current fees</span>
+              <button class="btn btn-outline-navy btn-sm select-course-btn" type="button" data-course="Refresher Classes">Enquire About Refresher</button>
+            </div>
+          </article>
+
+          <article class="course-card" data-category="flexible">
+            <div>
+              <div class="course-meta">
+                <span class="course-tag">Flexible Schedule</span>
+              </div>
+              <h3>Weekend, Early Morning &amp; Evening Classes</h3>
+              <p>Study without disrupting your job or school timetable. Attend early morning from 6:30am, late evening up to 7:00pm, or on weekends.</p>
+              <ul class="course-list">
+                <li>Morning sessions starting 6:30am</li>
+                <li>Evening sessions running until 7:00pm</li>
+                <li>Dedicated weekend classes</li>
+              </ul>
+            </div>
+            <div class="course-foot">
+              <span class="fee-note">Call or WhatsApp for current fees</span>
+              <button class="btn btn-outline-navy btn-sm select-course-btn" type="button" data-course="Weekend / Early Morning / Evening Classes">Book Flexible Schedule</button>
+            </div>
+          </article>
+
+          <article class="course-card" data-category="college">
+            <div>
+              <div class="course-meta">
+                <span class="course-tag">Computer College</span>
+                <span class="price-pill">KSh 4,500</span>
+              </div>
+              <h3>Computer Packages</h3>
+              <p>Practical computer literacy training designed for workplace readiness, school leavers, and business productivity.</p>
+              <ul class="course-list">
+                <li>Hands-on computer training</li>
+                <li>Clear, accessible fee of KSh 4,500</li>
+                <li>Convenient Machakos Town &amp; branch support</li>
+              </ul>
+            </div>
+            <div class="course-foot">
+              <span class="fee-note">Package Fee: KSh 4,500</span>
+              <button class="btn btn-primary btn-sm select-course-btn" type="button" data-course="Computer Packages (KSh 4,500)">Enrol for Computer Packages</button>
+            </div>
+          </article>
+
+          <article class="course-card" data-category="college">
+            <div>
+              <div class="course-meta">
+                <span class="course-tag">On-Site Service</span>
+              </div>
+              <h3>Passport Photos</h3>
+              <p>Convenient, clean passport-size photographs taken on site for school registration, licence applications, and official paperwork.</p>
+              <ul class="course-list">
+                <li>Quick service at the school</li>
+                <li>Saves an extra trip into town</li>
+                <li>Available for students and walk-in clients</li>
+              </ul>
+            </div>
+            <div class="course-foot">
+              <span class="fee-note">Visit or call for details</span>
+              <button class="btn btn-outline-navy btn-sm select-course-btn" type="button" data-course="Passport Photos">Enquire About Passport Photos</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How Enrolment Works -->
+    <section class="section" aria-labelledby="steps-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Simple Registration</span>
+          <h2 id="steps-heading">How Enrolment Works in 3 Steps</h2>
+          <p>Getting started at Beckyn Driving School &amp; Computer College is straightforward across all four branches.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Choose Your Course &amp; Branch</h3>
+            <p>Pick your driving category, refresher or weekend class, or the KSh 4,500 computer package, and select Machakos Town, Tala, Kimutwa, or Kitengela.</p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>Confirm Current Fees &amp; Timetable</h3>
+            <p>Call, WhatsApp, or visit the office to confirm current driving fees, registration requirements, and your preferred slot between 6:30am and 7:00pm.</p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>Begin Your Training</h3>
+            <p>Start hands-on lessons with our professional instructors, complete with free basic mechanics, defensive driving, first aid, and pick-and-drop options.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Branches -->
+    <section class="section section-alt" id="branches" aria-labelledby="branches-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Our Locations</span>
+          <h2 id="branches-heading">Four Branches Serving Machakos County &amp; Kitengela</h2>
+          <p>Visit our main office in Machakos Town or reach out to enrol at Tala, Kimutwa, or Kitengela.</p>
+        </div>
+
+        <div class="branches-grid">
+          <article class="branch-card is-main">
+            <div>
+              <div class="branch-head">
+                <h3>Machakos Town Branch</h3>
+                <span class="branch-badge">Main Branch</span>
+              </div>
+              <p class="branch-address">Bus Park, Kilu Mosa Building, 1st Floor, Room 8</p>
+              <p class="branch-desc">Centrally located right at Machakos Town Bus Park for easy access to theory classes, practical training, computer packages, and passport photos.</p>
+            </div>
+            <div class="branch-actions">
+              <a class="btn btn-primary btn-sm" href="tel:+254745427995">Call 0745 427 995</a>
+              <button class="btn btn-outline-navy btn-sm select-branch-btn" type="button" data-branch="Machakos Town (Main Branch)">Enrol Here</button>
+            </div>
+          </article>
+
+          <article class="branch-card">
+            <div>
+              <div class="branch-head">
+                <h3>Tala Branch</h3>
+                <span class="branch-badge subtle">Branch Office</span>
+              </div>
+              <p class="branch-address">Opposite Africana Hotel, 1st Floor, Room 3</p>
+              <p class="branch-desc">Conveniently positioned in Tala town for learners across Kangundo and Matungulu looking for daytime, early morning, evening, or weekend training.</p>
+            </div>
+            <div class="branch-actions">
+              <a class="btn btn-primary btn-sm" href="tel:+254725681225">Call 0725 681 225</a>
+              <button class="btn btn-outline-navy btn-sm select-branch-btn" type="button" data-branch="Tala Branch">Enrol Here</button>
+            </div>
+          </article>
+
+          <article class="branch-card">
+            <div>
+              <div class="branch-head">
+                <h3>Kimutwa Branch</h3>
+                <span class="branch-badge subtle">Branch Office</span>
+              </div>
+              <p class="branch-address">Kimutwa, Machakos County</p>
+              <p class="branch-desc">Serving students and residents around Kimutwa. Call or WhatsApp our office lines for exact directions and current class schedules.</p>
+            </div>
+            <div class="branch-actions">
+              <a class="btn btn-primary btn-sm" href="tel:+254716233916">Call 0716 233 916</a>
+              <button class="btn btn-outline-navy btn-sm select-branch-btn" type="button" data-branch="Kimutwa Branch">Enrol Here</button>
+            </div>
+          </article>
+
+          <article class="branch-card">
+            <div>
+              <div class="branch-head">
+                <h3>Kitengela Branch</h3>
+                <span class="branch-badge subtle">Branch Office</span>
+              </div>
+              <p class="branch-address">Kitengela Town</p>
+              <p class="branch-desc">Serving learners in Kitengela and along Mombasa Road. Call or WhatsApp us for directions, fee details, and pick-and-drop availability.</p>
+            </div>
+            <div class="branch-actions">
+              <a class="btn btn-primary btn-sm" href="https://wa.me/254745427995?text=Hello%20Beckyn%20Driving%20School%2C%20I%20would%20like%20directions%20and%20details%20for%20your%20Kitengela%20branch." target="_blank" rel="noopener">WhatsApp for Directions</a>
+              <button class="btn btn-outline-navy btn-sm select-branch-btn" type="button" data-branch="Kitengela Branch">Enrol Here</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Common Questions</span>
+          <h2 id="faq-heading">Frequently Asked Questions</h2>
+          <p>Quick answers about our schedules, pick-and-drop service, computer packages, and enrolment.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="true" aria-controls="faq-1">
+              <span>How long is the driving course?</span>
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"/>
+              </svg>
+            </button>
+            <div class="faq-panel" id="faq-1">
+              Course duration depends on the driving category you choose (light vehicle, motorcycle, heavy vehicle, or refresher) and whether you attend regular weekday, early morning, evening, or weekend sessions. Please call or WhatsApp 0745 427 995 or 0725 681 225 for the current schedule and duration for your preferred category.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-2">
+              <span>Do you offer weekend, early morning, and late evening classes?</span>
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"/>
+              </svg>
+            </button>
+            <div class="faq-panel" id="faq-2" hidden>
+              Yes. We run early morning classes starting from 6:30am, late evening classes up to 7:00pm, and weekend classes so learners who work or attend college can train comfortably.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-3">
+              <span>Do you offer pick and drop services?</span>
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"/>
+              </svg>
+            </button>
+            <div class="faq-panel" id="faq-3" hidden>
+              Yes, pick and drop services are available. When enquiring or registering, let our office know your location and preferred class time so we can confirm pickup arrangements for your branch.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-4">
+              <span>How much are the computer packages and driving lessons?</span>
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"/>
+              </svg>
+            </button>
+            <div class="faq-panel" id="faq-4" hidden>
+              Computer packages are KSh 4,500. For driving courses (light vehicle, motorcycle, heavy vehicle, and refresher classes), please call or WhatsApp our admissions lines for current fees.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-5">
+              <span>What do I need to enrol?</span>
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"/>
+              </svg>
+            </button>
+            <div class="faq-panel" id="faq-5" hidden>
+              Enrolment requirements vary depending on whether you are registering for a driving category, refresher classes, or computer packages. Contact our office on 0745 427 995, 0725 681 225, or 0716 233 916—or visit our Machakos Town, Tala, Kimutwa, or Kitengela office—and we will give you the exact current checklist. Passport photos can also be taken right at the school.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Enrol / Contact -->
+    <section class="section section-alt" id="enrol" aria-labelledby="enrol-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Enrol &amp; Contact</span>
+          <h2 id="enrol-heading">Ready to Start? Send an Enquiry or Call Us Directly</h2>
+          <p>Fill in your details below to generate a ready-to-send WhatsApp message to our admissions desk, or call any of our lines directly.</p>
+        </div>
+
+        <div class="enrol-grid">
+          <div class="contact-panel">
+            <h3>Direct Contact Channels</h3>
+            <p>Reach our office team between 6:30am and 7:00pm for current driving fees, computer packages, or branch directions.</p>
+
+            <div class="channel-list">
+              <div class="channel-item">
+                <span class="channel-label">Phone / WhatsApp 1</span>
+                <a class="channel-value" href="tel:+254745427995">0745 427 995</a>
+              </div>
+              <div class="channel-item">
+                <span class="channel-label">Phone / WhatsApp 2</span>
+                <a class="channel-value" href="tel:+254725681225">0725 681 225</a>
+              </div>
+              <div class="channel-item">
+                <span class="channel-label">Phone 3</span>
+                <a class="channel-value" href="tel:+254716233916">0716 233 916</a>
+              </div>
+              <div class="channel-item">
+                <span class="channel-label">Email</span>
+                <a class="channel-value" href="mailto:beckyndrivingschool@gmail.com">beckyndrivingschool@gmail.com</a>
+              </div>
+              <div class="channel-item">
+                <span class="channel-label">Main Branch Address</span>
+                <span class="channel-value">Machakos Town, Bus Park, Kilu Mosa Building, 1st Floor, Room 8</span>
+              </div>
+            </div>
+
+            <div class="wa-buttons">
+              <a class="btn btn-primary btn-sm" href="https://wa.me/254745427995?text=Hello%20Beckyn%20Driving%20School%2C%20I%20would%20like%20to%20enquire%20about%20enrolling." target="_blank" rel="noopener">WhatsApp 0745 427 995</a>
+              <a class="btn btn-outline-navy btn-sm" href="https://wa.me/254725681225?text=Hello%20Beckyn%20Driving%20School%2C%20I%20would%20like%20to%20enquire%20about%20enrolling." target="_blank" rel="noopener">WhatsApp 0725 681 225</a>
+            </div>
+          </div>
+
+          <form class="form-panel" id="enrol-form">
+            <h3>Enrolment Enquiry Form</h3>
+            <p>Your details below build a WhatsApp message you can send immediately—no account or email login needed.</p>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="f-name">Full Name</label>
+                <input id="f-name" name="name" type="text" placeholder="e.g. Faith Mutua" required>
+              </div>
+
+              <div class="field">
+                <label for="f-phone">Your Phone Number</label>
+                <input id="f-phone" name="phone" type="tel" placeholder="e.g. 0712 345 678" required>
+              </div>
+
+              <div class="field">
+                <label for="f-branch">Preferred Branch</label>
+                <select id="f-branch" name="branch">
+                  <option value="Machakos Town (Main Branch)">Machakos Town (Main Branch)</option>
+                  <option value="Tala Branch">Tala Branch (Opp. Africana Hotel)</option>
+                  <option value="Kimutwa Branch">Kimutwa Branch</option>
+                  <option value="Kitengela Branch">Kitengela Branch</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="f-course">Course / Service</label>
+                <select id="f-course" name="course">
+                  <option value="Light Vehicle Driving">Light Vehicle Driving</option>
+                  <option value="Motorcycle Riding">Motorcycle Riding</option>
+                  <option value="Heavy Vehicle Driving">Heavy Vehicle Driving</option>
+                  <option value="Refresher Classes">Affordable Refresher Classes</option>
+                  <option value="Weekend / Early Morning / Evening Classes">Weekend / Early Morning / Evening Classes</option>
+                  <option value="Computer Packages (KSh 4,500)">Computer Packages (KSh 4,500)</option>
+                  <option value="Passport Photos">Passport Photos</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="f-time">Preferred Class Time</label>
+                <select id="f-time" name="time">
+                  <option value="Early Morning (from 6:30am)">Early Morning (from 6:30am)</option>
+                  <option value="Daytime">Daytime</option>
+                  <option value="Late Evening (up to 7:00pm)">Late Evening (up to 7:00pm)</option>
+                  <option value="Weekend Classes">Weekend Classes</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="f-wa-line">Send to WhatsApp Line</label>
+                <select id="f-wa-line" name="waLine">
+                  <option value="254745427995">0745 427 995 (Main Line)</option>
+                  <option value="254725681225">0725 681 225 (Branch Line)</option>
+                </select>
+              </div>
+
+              <div class="field full">
+                <label for="f-notes">Extra Notes (Optional — e.g. pick &amp; drop location)</label>
+                <textarea id="f-notes" name="notes" placeholder="Ask about current driving fees, pick and drop availability in your area, or start dates..."></textarea>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-accent" type="submit">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+                Send Enquiry on WhatsApp
+              </button>
+              <button class="btn btn-outline-navy btn-sm" type="button" id="copy-msg-btn">Copy Message</button>
+            </div>
+
+            <div class="preview-box" aria-live="polite">
+              <strong>Live WhatsApp Message Preview:</strong>
+              <p class="preview-text" id="wa-preview"></p>
+            </div>
+            <div class="status-note" id="form-status" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Beckyn Driving School &amp; Computer College</p>
+          <p class="footer-tagline">"The Key to Safe Driving"</p>
+          <p style="margin: 0; font-size: 0.9rem;">
+            Professional driver training, free basic mechanics, free defensive driving, first aid classes, computer packages (KSh 4,500), and passport photos.
+          </p>
+        </div>
+
+        <div>
+          <h4>Branches</h4>
+          <ul class="footer-links">
+            <li>Machakos Town (Main): Bus Park, Kilu Mosa Building, 1st Floor, Room 8</li>
+            <li>Tala: Opposite Africana Hotel, 1st Floor, Room 3</li>
+            <li>Kimutwa Branch</li>
+            <li>Kitengela Branch</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contact Numbers &amp; Email</h4>
+          <ul class="footer-links">
+            <li><a href="tel:+254745427995">Call / WhatsApp: 0745 427 995</a></li>
+            <li><a href="tel:+254725681225">Call / WhatsApp: 0725 681 225</a></li>
+            <li><a href="tel:+254716233916">Call: 0716 233 916</a></li>
+            <li><a href="mailto:beckyndrivingschool@gmail.com">beckyndrivingschool@gmail.com</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#courses">Courses &amp; Services</a></li>
+            <li><a href="#branches">Our Branches</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#enrol">Enrol / Contact</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="year"></span> Beckyn Driving School &amp; Computer College. All rights reserved.</span>
+        <span>Classes 6:30am – 7:00pm &bull; Weekend Classes Available</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // Footer year
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      // Mobile menu toggle
+      var menuToggle = document.getElementById("menu-toggle");
+      var mainNav = document.getElementById("main-nav");
+      var navLinks = mainNav.querySelectorAll("a");
+
+      menuToggle.addEventListener("click", function () {
+        var expanded = menuToggle.getAttribute("aria-expanded") === "true";
+        menuToggle.setAttribute("aria-expanded", String(!expanded));
+        mainNav.classList.toggle("is-open", !expanded);
+      });
+
+      navLinks.forEach(function (link) {
+        link.addEventListener("click", function () {
+          mainNav.classList.remove("is-open");
+          menuToggle.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      // Active nav highlight on scroll
+      var sections = ["home", "courses", "branches", "faq", "enrol"].map(function (id) {
+        return document.getElementById(id);
+      });
+
+      function updateActiveNav() {
+        var scrollPos = window.scrollY + 120;
+        var currentId = "home";
+        sections.forEach(function (sec) {
+          if (sec && sec.offsetTop <= scrollPos) {
+            currentId = sec.id;
+          }
+        });
+        navLinks.forEach(function (link) {
+          link.classList.toggle("is-active", link.getAttribute("data-nav") === currentId);
+        });
+      }
+
+      window.addEventListener("scroll", updateActiveNav, { passive: true });
+      updateActiveNav();
+
+      // Course category filter tabs
+      var filterBtns = document.querySelectorAll(".tab-btn");
+      var courseCards = document.querySelectorAll(".course-card");
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var filter = btn.getAttribute("data-filter");
+          filterBtns.forEach(function (b) {
+            b.setAttribute("aria-selected", String(b === btn));
+          });
+          courseCards.forEach(function (card) {
+            var cat = card.getAttribute("data-category");
+            card.hidden = filter !== "all" && cat !== filter;
+          });
+        });
+      });
+
+      // FAQ accordion
+      var faqTriggers = document.querySelectorAll(".faq-trigger");
+      faqTriggers.forEach(function (trigger) {
+        trigger.addEventListener("click", function () {
+          var expanded = trigger.getAttribute("aria-expanded") === "true";
+          var panel = document.getElementById(trigger.getAttribute("aria-controls"));
+          trigger.setAttribute("aria-expanded", String(!expanded));
+          if (panel) {
+            panel.hidden = expanded;
+          }
+        });
+      });
+
+      // Enrolment form + WhatsApp message builder
+      var form = document.getElementById("enrol-form");
+      var nameInput = document.getElementById("f-name");
+      var phoneInput = document.getElementById("f-phone");
+      var branchSelect = document.getElementById("f-branch");
+      var courseSelect = document.getElementById("f-course");
+      var timeSelect = document.getElementById("f-time");
+      var waLineSelect = document.getElementById("f-wa-line");
+      var notesInput = document.getElementById("f-notes");
+      var previewEl = document.getElementById("wa-preview");
+      var statusEl = document.getElementById("form-status");
+      var copyBtn = document.getElementById("copy-msg-btn");
+
+      function buildMessage() {
+        var name = nameInput.value.trim() || "[Your Name]";
+        var phone = phoneInput.value.trim() || "[Your Phone Number]";
+        var branch = branchSelect.value;
+        var course = courseSelect.value;
+        var time = timeSelect.value;
+        var notes = notesInput.value.trim();
+
+        var lines = [
+          "Hello Beckyn Driving School & Computer College,",
+          "I would like to enquire about enrolling:",
+          "- Name: " + name,
+          "- Phone: " + phone,
+          "- Branch: " + branch,
+          "- Course / Service: " + course,
+          "- Preferred Time: " + time
+        ];
+
+        if (notes) {
+          lines.push("- Notes: " + notes);
+        }
+
+        lines.push("Please share current fees, requirements, and next intake details.");
+        return lines.join("\n");
+      }
+
+      function refreshPreview() {
+        previewEl.textContent = buildMessage();
+      }
+
+      [nameInput, phoneInput, branchSelect, courseSelect, timeSelect, notesInput].forEach(function (el) {
+        el.addEventListener("input", refreshPreview);
+        el.addEventListener("change", refreshPreview);
+      });
+      refreshPreview();
+
+      // Quick-select course from course cards
+      document.querySelectorAll(".select-course-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var chosenCourse = btn.getAttribute("data-course");
+          courseSelect.value = chosenCourse;
+          refreshPreview();
+          document.getElementById("enrol").scrollIntoView({ behavior: "smooth" });
+          nameInput.focus({ preventScroll: true });
+          statusEl.textContent = "Selected \"" + chosenCourse + "\" in the enquiry form below.";
+        });
+      });
+
+      // Quick-select branch from branch cards
+      document.querySelectorAll(".select-branch-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var chosenBranch = btn.getAttribute("data-branch");
+          branchSelect.value = chosenBranch;
+          refreshPreview();
+          document.getElementById("enrol").scrollIntoView({ behavior: "smooth" });
+          nameInput.focus({ preventScroll: true });
+          statusEl.textContent = "Selected \"" + chosenBranch + "\" in the enquiry form below.";
+        });
+      });
+
+      // Submit opens WhatsApp with pre-filled message
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        if (!nameInput.value.trim() || !phoneInput.value.trim()) {
+          statusEl.textContent = "Please enter your full name and phone number first.";
+          return;
+        }
+        var msg = buildMessage();
+        var number = waLineSelect.value;
+        var waUrl = "https://wa.me/" + number + "?text=" + encodeURIComponent(msg);
+        statusEl.textContent = "Opening WhatsApp with your enquiry message...";
+        window.open(waUrl, "_blank", "noopener");
+      });
+
+      // Copy message fallback
+      copyBtn.addEventListener("click", function () {
+        var msg = buildMessage();
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(msg).then(function () {
+            statusEl.textContent = "Enquiry message copied. You can paste it into WhatsApp or SMS.";
+          }, function () {
+            statusEl.textContent = "Could not copy automatically. Please select and copy the preview above.";
+          });
+        } else {
+          statusEl.textContent = "Please select and copy the message preview above.";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
